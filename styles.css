@@ -36,7 +36,7 @@ header h1{
     display: block;
     width: 280px;
     max-width: 100%;
-    height: auto;
+    height: 100;
     margin: 0 auto 40px;
     border-radius: 25px;
     border: 6px solid #ffffff;
